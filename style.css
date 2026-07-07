@@ -1,0 +1,324 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    margin-bottom: -4px;
+    max-width: 100%;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    background-color: #fd6e0a;
+    font-weight: 700;
+    color: white;
+    font-size: 20px;
+    border: 1px solid transparent;
+}
+
+.btn:hover {
+    background-color: white;
+    color: #fd6e0a;
+    border: 1px solid #fd6e0a;
+    transition: .3s;
+    cursor: pointer;
+
+}
+
+/* Common Style  */
+
+.container {
+    max-width: 85%;
+    margin: auto;
+}
+
+
+/* Common Style End */
+
+/* Nav Start */
+nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 85%;
+    margin: auto;
+    padding: 10px 0;
+
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 32px;
+
+}
+
+.logo-r {
+    color: #fd6e0a;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    align-items: center;
+
+}
+nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* Nav End */
+
+/* hero */
+
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sup-hero {
+    background-color: #fff8f3;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-left h3 {
+    font-weight: 500;
+    font-size: 35px;
+}
+
+.hero-left h2 {
+    font-size: 45px;
+    font-weight: 700;
+
+}
+
+.hero-left p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.btn-parent {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+
+}
+
+.btn-parent button {
+    font-size: 15px;
+}
+
+.hero-right-img {
+    position: absolute;
+    top: 62px;
+    z-index: -1;
+}
+
+.about-parent {
+    background-color: #fff8f3;
+    text-align: center;
+    margin-top: 30px;
+    border-radius: 5px;
+    padding: 50px;
+
+}
+
+.about-inner {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+
+}
+
+.a-inner {
+    padding: 10px;
+    width: 25%;
+}
+
+.about-parent P {
+    font-size: 1em;
+}
+
+.about-parent h2 {
+    font-weight: 700;
+    padding: 20px 0;
+}
+
+.about-inner h3 {
+    font-size: 15px;
+}
+
+.what-section {
+    text-align: center;
+    padding: 30px;
+    margin: 30px auto;
+}
+
+/* Card */
+.card {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+
+}
+
+.card1 {
+    box-shadow:
+        5px 5px 15px rgba(109, 116, 119, 0.4),
+        /* Light blue shadow */
+        -5px -5px 15px rgba(255, 255, 255, 0.6);
+        padding: 15px;
+        border-radius: 10px;
+
+    /* White shadow */
+
+}
+.card1 h3{
+    font-size: 14px;
+    padding: 10px 0;
+
+}
+.card1 p{
+    font-size: 12px;
+}
+.card1 img{
+    border-radius: 10px;
+}
+
+
+.resume{
+    padding: 30px 0;
+    text-align: center;
+}
+
+.section-parent{
+    display: flex;
+
+}
+.education{
+    border-bottom: 1px solid black;
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 10px;
+    width: 90%;
+}
+.education, .exprience h2{
+    font-size: 1rem;
+
+}
+.education, .exprience h3{
+    font-size: 0.9rem;
+    font-weight: 600;
+
+}
+.education, .exprience h4{
+    font-size: 0.8rem;
+    font-weight: 500;
+
+}
+.education, .exprience p{
+    font-size: 12px;
+}
+
+.exprience{
+    padding: 10px;
+    border-bottom: 1px solid black;
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+    
+}
+.none{
+
+    border-bottom: none;
+}
+.mid-btn{
+    text-align: center;
+    display: block;
+    margin-top: 20px;
+}
+
+.work{
+    padding: 20px 0;
+}
+.work h2{
+    text-align: center;
+    margin-top: 30px;
+}
+.work img{
+    width: 100%;
+}
+
+
+/* Footer */
+
+.footer-bg{
+    background-color: #fff8f3;
+    padding: 30px 0;
+}
+.f-footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0;
+    box-sizing: border-box;
+
+}
+.f-icon{
+    width: 45%;
+
+
+}
+.f-icon h2{
+    padding: 15px 0;
+
+}
+.f-icon p{
+    font-size: 14px;
+    padding: 15px 0;
+}
+.f-form{
+    width: 45%;
+
+}
+.f-form h2{
+    padding: 20px 0;
+
+
+}
+.footer-form .input{
+    height: 40px;
+    width: 70%;
+    display: grid;
+    border-radius: 10px;
+    border:none;
+    padding: 10px;
+    outline: 1px solid transparent;
+
+}
+.footer-form input:hover{
+        outline: 1px solid #fd6e0a;
+        transition: .4s;
+}
+
+.ms{
+    height: 100px;
+    width: 70%;
+    border-radius: 10px;
+    border:none;
+    padding: 10px;
+}
+.f-btn{
+    display: block;
+    margin-top: 15px;
+}
